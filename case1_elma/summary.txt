@@ -1,0 +1,8 @@
+rows=12162
+processes=1000
+task_created=4591
+task_completed=4581
+open_tasks=10
+completed_processes=990
+candidate_rows=344
+candidate_processes=285

@@ -1,0 +1,4 @@
+﻿ActivityName,Result,Cases
+Заявка выполнена,fulfilled,911
+Заявка отклонена,rejected,63
+Заявка отменена,cancelled,26
